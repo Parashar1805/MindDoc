@@ -1,0 +1,7 @@
+CHB_MIT_Dataset
+MindDoc
+best_l_sclnet_model.pth
+backend/ModelPrediction/Model
+backend/node_modules
+backend/.env
+backend/dest
